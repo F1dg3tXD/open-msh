@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dcipkh7br1qi7"]
+
+[resource]
+resource_name = "boneArmL"
+cull_mode = 2
+albedo_color = Color(0, 0.72049946, 0.90644974, 1)
+roughness = 0.5
