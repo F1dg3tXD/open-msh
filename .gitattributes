@@ -1,2 +1,8 @@
-# Normalize EOL for all files that Git considers text files.
-* text=auto eol=lf
+# Auto-detect text files and normalize line endings
+* text=auto
+
+# Ensure .DS_Store is never added to the repository
+.DS_Store export-ignore
+**/.DS_Store export-ignore
+*.ds_store export-ignore
+**/*.ds_store export-ignore
