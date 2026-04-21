@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://export_panel"]
+
+[node name="ExportPanel" type="PanelContainer"]
+offset_right = 250.0
+offset_bottom = 300.0
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 2
+theme_override_constants/left = 10
+theme_override_constants/top = 10
+theme_override_constants/right = 10
+theme_override_constants/bottom = 10
+
+[node name="VBox" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="MarginContainer/VBox"]
+layout_mode = 2
+text = "OpenMSH SDK"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBox"]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="MarginContainer/VBox"]
+layout_mode = 2
+text = "Experience Name:"
+
+[node name="NameEdit" type="LineEdit" parent="MarginContainer/VBox"]
+layout_mode = 2
+placeholder_text = "My Experience"
+
+[node name="AuthorLabel" type="Label" parent="MarginContainer/VBox"]
+layout_mode = 2
+text = "Author:"
+
+[node name="AuthorEdit" type="LineEdit" parent="MarginContainer/VBox"]
+layout_mode = 2
+placeholder_text = "Creator"
+
+[node name="VersionLabel" type="Label" parent="MarginContainer/VBox"]
+layout_mode = 2
+text = "Version:"
+
+[node name="VersionEdit" type="LineEdit" parent="MarginContainer/VBox"]
+layout_mode = 2
+placeholder_text = "1.0.0"
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBox"]
+layout_mode = 2
+
+[node name="ExportButton" type="Button" parent="MarginContainer/VBox"]
+layout_mode = 2
+text = "Export Experience"
+
+[node name="OpenFolderButton" type="Button" parent="MarginContainer/VBox"]
+layout_mode = 2
+text = "Open Folder"
+
+[node name="StatusLabel" type="Label" parent="MarginContainer/VBox"]
+layout_mode = 2
+text = "Ready"

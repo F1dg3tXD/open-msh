@@ -1,3 +1,48 @@
 [gd_scene format=3 uid="uid://dpvbbo237k57k"]
 
-[node name="main" type="Node3D" unique_id=391390296]
+[ext_resource type="PackedScene" uid="uid://bm7vhctjmcxna" path="res://player/player.tscn" id="1_o51kb"]
+[ext_resource type="PackedScene" uid="uid://cs4tu7yr6os7s" path="res://player/pause_menu.tscn" id="2_pause"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sky"]
+sky_top_color = Color(0.047058824, 0.45098048, 0.8235295, 1)
+sky_horizon_color = Color(0.4901961, 0.74117655, 0.9686275, 1)
+ground_bottom_color = Color(0.15686275, 0.1764706, 0.22745098, 1)
+ground_horizon_color = Color(0.4901961, 0.74117655, 0.9686275, 1)
+
+[sub_resource type="Sky" id="Sky_main"]
+sky_material = SubResource("ProceduralSkyMaterial_sky")
+
+[sub_resource type="Environment" id="Environment_main"]
+background_mode = 2
+sky = SubResource("Sky_main")
+ambient_light_source = 2
+ambient_light_color = Color(0.4901961, 0.74117655, 0.9686275, 1)
+ambient_light_energy = 0.5
+tonemap_mode = 2
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_floor"]
+size = Vector3(20, 1, 20)
+
+[node name="main" type="Node3D" unique_id=1919645406]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1018256498]
+environment = SubResource("Environment_main")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=629786985]
+transform = Transform3D(-0.8660253, -0.35355347, -0.35355338, 6.181724e-08, -0.70710677, 0.70710677, -0.50000006, 0.61237234, 0.6123724, 0, 10, 0)
+shadow_enabled = true
+
+[node name="Floor" type="StaticBody3D" parent="." unique_id=1308513624]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Floor" unique_id=1746075026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+size = Vector3(20, 1, 20)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=1516485738]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+shape = SubResource("BoxShape3D_floor")
+
+[node name="player" parent="." unique_id=60441100 instance=ExtResource("1_o51kb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+
+[node name="PauseMenu" parent="." unique_id=1079468835 instance=ExtResource("2_pause")]

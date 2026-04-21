@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://launcher_ui"]
+
+[node name="LauncherUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBox" type="VBoxContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = -20.0
+
+[node name="Title" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "OpenMSH Launcher"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="Panel/VBox"]
+layout_mode = 2
+
+[node name="ExpLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "Experiences"
+
+[node name="ExperienceList" type="ItemList" parent="Panel/VBox"]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ServerLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "Servers"
+
+[node name="ServerList" type="ItemList" parent="Panel/VBox"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Buttons" type="HBoxContainer" parent="Panel/VBox"]
+layout_mode = 2
+
+[node name="JoinButton" type="Button" parent="Panel/VBox/Buttons"]
+layout_mode = 2
+text = "Join"
+
+[node name="HostButton" type="Button" parent="Panel/VBox/Buttons"]
+layout_mode = 2
+text = "Host"
+
+[node name="RefreshButton" type="Button" parent="Panel/VBox/Buttons"]
+layout_mode = 2
+text = "Refresh"
+
+[node name="StatusLabel" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -30.0
+text = "Ready"
+horizontal_alignment = 1

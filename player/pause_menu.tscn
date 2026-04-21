@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://cs4tu7yr6os7s"]
+
+[ext_resource type="Script" uid="uid://bnclw4mbuac8x" path="res://player/pause_menu.gd" id="1_1yyas"]
+
+[node name="PauseMenu" type="Control" unique_id=307817710]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1yyas")
+
+[node name="DarkOverlay" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.5)
+
+[node name="MenuPanel" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -200.0
+offset_top = -250.0
+offset_right = -40.0
+offset_bottom = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="VBox" type="VBoxContainer" parent="MenuPanel"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="MenuPanel/VBox"]
+layout_mode = 2
+text = "PAUSED"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="MenuPanel/VBox"]
+layout_mode = 2
+
+[node name="ResumeButton" type="Button" parent="MenuPanel/VBox"]
+layout_mode = 2
+text = "Resume"
+
+[node name="CharacterButton" type="Button" parent="MenuPanel/VBox"]
+layout_mode = 2
+text = "Character"
+
+[node name="OptionsButton" type="Button" parent="MenuPanel/VBox"]
+layout_mode = 2
+text = "Options"
+
+[node name="HSeparator2" type="HSeparator" parent="MenuPanel/VBox"]
+layout_mode = 2
+
+[node name="LeaveButton" type="Button" parent="MenuPanel/VBox"]
+layout_mode = 2
+text = "Leave Game"
